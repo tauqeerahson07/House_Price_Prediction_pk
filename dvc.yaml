@@ -1,0 +1,15 @@
+stages:
+  train:
+    cmd: python src/train.py
+    deps:
+      - data/zameen-updated.csv
+      - src/train.py
+    params:
+      - split.test_size
+      - train.n_estimators
+      - train.random_state
+    outs:
+      - model/model.pkl
+    metrics:
+      - metrics/eval.json:
+          cache: false

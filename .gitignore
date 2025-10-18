@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pkl
+*.npy
+*.csv
+.dvc/
+.vscode/
+env/
+.venv/
+model/
+tmp/
